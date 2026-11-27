@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bipin Chowdary · Cybersecurity</title>
+<meta name="description" content="Kashineedi Bipin Chowdary – OSCP-certified penetration tester focused on web, API and Active Directory security. Hyderabad, India.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kashineedi Bipin Chowdary · Penetration Tester (OSCP)">
+<meta property="og:description" content="VAPT · Web, API & Active Directory security · OSCP certified · Hyderabad, India">
+<meta property="og:url" content="https://bipin1502.github.io/">
+<!-- Add a 1200x630 preview image to the repo as og.png, then uncomment:
+<meta property="og:image" content="https://bipin1502.github.io/og.png"> -->
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0f14'/%3E%3Ctext x='10' y='43' font-family='monospace' font-size='30' font-weight='700' fill='%2334d399'%3E%3E_%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0f14; --panel:#111821; --line:#1f2a36; --text:#d7dee7; --muted:#8a97a6;
+  --accent:#34d399; --accent-ink:#06281c; --chip:#16202b;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme: light){
+  :root{ --bg:#f7f8fa; --panel:#ffffff; --line:#e3e7ec; --text:#18202a; --muted:#5b6876;
+         --accent:#047857; --accent-ink:#ffffff; --chip:#eef2f5; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+.logo{font:600 14px var(--mono);color:var(--text);white-space:nowrap}
+.logo b{color:var(--accent);font-weight:600}
+.links{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{font:13px var(--mono);color:var(--muted);white-space:nowrap}
+.links a:hover{color:var(--text);text-decoration:none}
+
+/* hero */
+.hero{padding-top:72px;padding-bottom:48px}
+.kicker{font:12px var(--mono);letter-spacing:.12em;color:var(--accent);text-transform:uppercase}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.1;margin:14px 0 16px;letter-spacing:-.02em}
+.lede{max-width:640px;color:var(--muted);font-size:18px;margin:0}
+.lede strong{color:var(--text);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:8px;
+  border:1px solid var(--line);color:var(--text);font:500 14px var(--sans);background:var(--panel)}
+.btn:hover{border-color:var(--accent);text-decoration:none}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:44px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+.stat .v{font:600 20px var(--mono);color:var(--text)}
+.stat .l{font-size:13px;color:var(--muted);margin-top:2px}
+
+/* sections */
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font:600 13px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 24px}
+h2::before{content:"# ";color:var(--muted)}
+
+/* experience */
+.job{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:20px 0}
+.job + .job{border-top:1px dashed var(--line)}
+.when{font:13px var(--mono);color:var(--muted);padding-top:3px}
+.job h3{margin:0;font-size:18px}
+.org{color:var(--muted);font-size:14px;margin:2px 0 10px}
+.job ul{margin:0;padding-left:18px}
+.job li{margin:6px 0}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}
+.card h3{margin:0 0 12px;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:12.5px var(--mono);background:var(--chip);border:1px solid var(--line);border-radius:6px;padding:3px 8px;color:var(--text)}
+
+/* projects */
+.proj h3{margin:0 0 4px;font-size:17px}
+.proj p{margin:8px 0 12px;color:var(--muted)}
+
+/* certs */
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cert .s{font:11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.cert .s.wip{color:#f59e0b}
+.cert h3{margin:8px 0 2px;font-size:16px}
+.cert .i{font-size:13px;color:var(--muted)}
+.sub{font:13px var(--mono);color:var(--muted);margin:28px 0 12px}
+
+/* contact */
+.contact p{max-width:620px;color:var(--muted);margin:0 0 20px}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:760px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .certs{grid-template-columns:repeat(2,1fr)}
+  .skills{grid-template-columns:1fr}
+  .job{grid-template-columns:1fr;gap:6px}
+}
+@media (max-width:480px){
+  .hero{padding-top:40px;padding-bottom:36px}
+  nav{flex-wrap:wrap;height:auto;padding:10px 0;gap:6px 16px}
+  .links{width:100%;justify-content:space-between;gap:0}
+  .kicker{font-size:11px;letter-spacing:.08em}
+  .lede{font-size:16px}
+  .certs{grid-template-columns:1fr}
+  .logo{font-size:13px}
+  .links{gap:14px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="logo" href="#top">bipin@security:<b>~$</b></a>
+      <div class="links">
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certs">Certs</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div class="kicker">Penetration Tester · VAPT · OSCP · Hyderabad, India</div>
+    <h1>Kashineedi Bipin Chowdary</h1>
+    <p class="lede">I find and help fix security weaknesses in <strong>web applications, APIs and Active Directory</strong>. OSCP certified, with hands-on experience in production penetration testing and offensive security research at EC-Council.</p>
+    <div class="cta">
+      <a class="btn primary" href="resume.pdf" download>Download Resume</a>
+      <a class="btn" href="mailto:k.bipinchowdary@gmail.com">Get in touch</a>
+      <a class="btn" href="https://github.com/Bipin1502" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/kashineedi-bipin-chowdary/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="v">OSCP</div><div class="l">OffSec · Oct 2025</div></div>
+      <div class="stat"><div class="v">9 months</div><div class="l">Hands-on offensive security</div></div>
+      <div class="stat"><div class="v">CEH · CPENT</div><div class="l">Attack content built at EC-Council</div></div>
+      <div class="stat"><div class="v">CRTO</div><div class="l">Red team training, in progress</div></div>
+    </div>
+  </div>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <div class="job">
+        <div class="when">Mar 2026 – Aug 2026</div>
+        <div>
+          <h3>Research Associate, Offensive Security</h3>
+          <div class="org">EC-Council · Hyderabad</div>
+          <ul>
+            <li>Built end-to-end attack chains, from initial access to exfiltration, across Active Directory and Linux labs.</li>
+            <li>Validated CEH and CPENT exploitation content against MITRE ATT&amp;CK before release to a global learner base.</li>
+            <li>Turned public threat intelligence into reproducible attack paths and tested PoC exploits with subject matter experts.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <div class="when">Dec 2025 – Feb 2026</div>
+        <div>
+          <h3>Cyber Security Intern</h3>
+          <div class="org">Onesaz (We-Think Edu Tech Pvt. Ltd.) · Hyderabad</div>
+          <ul>
+            <li>Performed authorised black-box penetration tests of live web applications and REST APIs.</li>
+            <li>Wrote reports with reproduction steps, CVSS ratings and prioritised remediation, and worked with engineering through each fix.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills &amp; tooling</h2>
+      <div class="skills">
+        <div class="card"><h3>Security testing</h3><div class="chips">
+          <span class="chip">Web App Pentesting</span><span class="chip">API Security</span><span class="chip">Network Pentesting</span>
+          <span class="chip">Active Directory</span><span class="chip">Privilege Escalation</span><span class="chip">Lateral Movement</span>
+          <span class="chip">Post-Exploitation</span><span class="chip">VAPT</span><span class="chip">PoC Development</span></div></div>
+        <div class="card"><h3>Vulnerability classes</h3><div class="chips">
+          <span class="chip">SQLi</span><span class="chip">XSS</span><span class="chip">CSRF</span><span class="chip">IDOR / BAC</span>
+          <span class="chip">Auth &amp; JWT flaws</span><span class="chip">Path Traversal</span><span class="chip">File Inclusion</span>
+          <span class="chip">Misconfiguration</span></div></div>
+        <div class="card"><h3>Tools</h3><div class="chips">
+          <span class="chip">Burp Suite</span><span class="chip">Nmap</span><span class="chip">Metasploit</span><span class="chip">Cobalt Strike</span>
+          <span class="chip">BloodHound</span><span class="chip">Impacket</span><span class="chip">NetExec</span><span class="chip">Mimikatz</span>
+          <span class="chip">sqlmap</span><span class="chip">Hashcat</span><span class="chip">Wireshark</span></div></div>
+        <div class="card"><h3>Frameworks &amp; languages</h3><div class="chips">
+          <span class="chip">OWASP Top 10</span><span class="chip">OWASP API Top 10</span><span class="chip">MITRE ATT&amp;CK</span>
+          <span class="chip">PTES</span><span class="chip">CVSS</span><span class="chip">Python</span><span class="chip">PowerShell</span>
+          <span class="chip">Bash</span><span class="chip">C</span><span class="chip">SQL</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="card proj">
+        <h3>Cyber Guard – SOC Incident Response Portal</h3>
+        <p>A Flask incident response portal with VirusTotal-based file analysis (PE and PDF inspection) and role-based access control for multi-user triage and audit trails.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">SQLite</span><span class="chip">REST API</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certs">
+    <div class="wrap">
+      <h2>Certifications &amp; training</h2>
+      <div class="certs">
+        <div class="card cert"><div class="s">Certified · Oct 2025</div><h3>OSCP</h3><div class="i">OffSec</div></div>
+        <div class="card cert"><div class="s">Certified · Mar 2024</div><h3>CompTIA Security+</h3><div class="i">CompTIA</div></div>
+        <div class="card cert"><div class="s">Certified · Jan 2024</div><h3>CCNA</h3><div class="i">Cisco</div></div>
+      </div>
+      <div class="sub">Ongoing training · Sep 2026 – Present</div>
+      <div class="certs">
+        <div class="card cert"><div class="s wip">In progress</div><h3>CRTO</h3><div class="i">Zero-Point Security</div></div>
+        <div class="card cert"><div class="s wip">In progress</div><h3>C Foundations for Security Engineers</h3><div class="i">White Knight Labs Academy</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>Open to VAPT, penetration testing, application security and security consultant roles. Available to join immediately and open to relocation.</p>
+      <div class="cta" style="margin-top:0">
+        <a class="btn primary" href="mailto:k.bipinchowdary@gmail.com">k.bipinchowdary@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/kashineedi-bipin-chowdary/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="resume.pdf" download>Download Resume</a>
+        <a class="btn" href="https://github.com/Bipin1502" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>B.Tech CSIT · MLR Institute of Technology · 2021–2025</span>
+    <span>All testing shown was authorised.</span>
+  </div>
+</footer>
+
+</body>
+</html>
